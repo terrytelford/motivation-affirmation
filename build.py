@@ -168,14 +168,14 @@ def affirmation_card(a, with_actions=True, root=""):
 # Amazon affiliate link. Swap in your own Associates tag (see README.md).
 # ---------------------------------------------------------------------------
 READING = {
-    "success": ("Atomic Habits", "James Clear", "https://www.amazon.com/dp/0735211299?tag=YOUR-ASSOCIATE-TAG"),
-    "health": ("Why We Sleep", "Matthew Walker", "https://www.amazon.com/dp/1501144316?tag=YOUR-ASSOCIATE-TAG"),
-    "wealth": ("I Will Teach You to Be Rich", "Ramit Sethi", "https://www.amazon.com/dp/1523505745?tag=YOUR-ASSOCIATE-TAG"),
-    "happiness": ("The Happiness Project", "Gretchen Rubin", "https://www.amazon.com/dp/0061583251?tag=YOUR-ASSOCIATE-TAG"),
-    "confidence": ("The Confidence Gap", "Russ Harris", "https://www.amazon.com/dp/1590309792?tag=YOUR-ASSOCIATE-TAG"),
-    "relationships": ("Attached", "Amir Levine & Rachel Heller", "https://www.amazon.com/dp/1585429139?tag=YOUR-ASSOCIATE-TAG"),
-    "sleep": ("Why We Sleep", "Matthew Walker", "https://www.amazon.com/dp/1501144316?tag=YOUR-ASSOCIATE-TAG"),
-    "gratitude": ("The Gratitude Diaries", "Janice Kaplan", "https://www.amazon.com/dp/1101906583?tag=YOUR-ASSOCIATE-TAG"),
+    "success": ("Atomic Habits", "James Clear", "https://www.amazon.ca/dp/0735211299?tag=madeincanad09-20"),
+    "health": ("Why We Sleep", "Matthew Walker", "https://www.amazon.ca/dp/1501144316?tag=madeincanad09-20"),
+    "wealth": ("I Will Teach You to Be Rich", "Ramit Sethi", "https://www.amazon.ca/dp/1523505745?tag=madeincanad09-20"),
+    "happiness": ("The Happiness Project", "Gretchen Rubin", "https://www.amazon.ca/dp/0061583251?tag=madeincanad09-20"),
+    "confidence": ("The Confidence Gap", "Russ Harris", "https://www.amazon.ca/dp/1590309792?tag=madeincanad09-20"),
+    "relationships": ("Attached", "Amir Levine & Rachel Heller", "https://www.amazon.ca/dp/1585429139?tag=madeincanad09-20"),
+    "sleep": ("Why We Sleep", "Matthew Walker", "https://www.amazon.ca/dp/1501144316?tag=madeincanad09-20"),
+    "gratitude": ("The Gratitude Diaries", "Janice Kaplan", "https://www.amazon.ca/dp/1101906583?tag=madeincanad09-20"),
 }
 
 BLOG_LINK_FOR_CATEGORY = {
@@ -988,7 +988,8 @@ def build_disclosure():
     <div class="prose-panel">
       <p>Motivation Affirmation is free to use, and we\u2019d like to keep it that way. To cover hosting and the time spent on content, this site uses two forms of monetization, both disclosed here in full.</p>
       <h2>Affiliate links</h2>
-      <p>Some links on category pages and in blog posts \u2014 most often book recommendations \u2014 are affiliate links, including links to Amazon through the Amazon Associates program. If you click one of these links and make a purchase, Motivation Affirmation may earn a small commission. This comes at no extra cost to you; the price you pay is the same either way.</p>
+      <p>Some links on category pages and in blog posts, most often book recommendations, are affiliate links, including links to Amazon through the Amazon Associates program. If you click one of these links and make a purchase, Motivation Affirmation may earn a small commission. This comes at no extra cost to you; the price you pay is the same either way.</p>
+      <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
       <h2>Display advertising</h2>
       <p>Some pages may show ads served by a third-party advertising network (such as Google AdSense). These networks may use cookies or similar technology to show relevant ads \u2014 see our <a href="privacy.html">privacy policy</a> for details on what that involves.</p>
       <h2>Editorial independence</h2>
