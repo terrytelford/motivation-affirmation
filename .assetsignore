@@ -1,0 +1,7 @@
+.git
+.gitignore
+build.py
+README.md
+vercel.json
+.assetsignore
+wrangler.toml
